@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipie Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="nav-left">
+            <div class="logo">RecipeFinder</div>
+            <div class="menu">
+                <ul type="none">
+                    <li>Help</li>
+                    <li>Shop</li>
+                    <li>What we do</li>
+                    <li><button>Donate</button></li>
+                </ul>
+            </div>
+        </div>
+        <div class="nav-right">
+            <ul type="none">
+                <li>Search</li>
+                <li>Login/Register</li>
+            </ul>
+        </div>
+
+    </header>
+    <section>
+        <h2>Recipe search</h2>
+        <p>Our recipe finder contains hundreds of heart healthy recipes with full nutritional analysis.</p>
+    </section>
+
+    <div class="search-bar">
+        <div class="items">
+        <h2>Search</h2>
+        <label for="search-input">Find a Recipe</label>
+        <input type="text" class="search-input" id="search-input">
+        <button onclick="getValue()">Search</button>
+        </div>
+    </div>
+
+    <div class="card-container" id="card-container">
+        
+    </div>
+
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-card">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div class="modal-content">
+                <div class="modal-left">
+                    <img src="" alt="" id="modal-img" class="modal-img">
+                    <div class="modal-tags">
+                        <span class="tag" id="modal-category"></span>
+                        <span class="tag" id="modal-area"></span>
+                    </div>
+                </div>
+                <div class="modal-right">
+                    <h2 id="modal-title"></h2>
+                    <div class="ingredients-section">
+                        <h3>Ingredients</h3>
+                        <ul id="ingredients-list"></ul>
+                    </div>
+                    <div class="instructions-section">
+                        <h3>Instructions</h3>
+                        <p id="modal-instructions"></p>
+                    </div>
+                    <a href="" target="_blank" id="modal-video" class="video-link">Watch Video Tutorial</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<script src="./script.js"></script>
+</body>
+
+</html>
